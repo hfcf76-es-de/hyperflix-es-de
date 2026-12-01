@@ -1,3 +1,5 @@
+![description](https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/hyperflix-es.svg)
+
 # Hyperflix (https://github.com/hfcf76-es-de), a theme for [ES-DE](https://es-de.org/)
 
 
