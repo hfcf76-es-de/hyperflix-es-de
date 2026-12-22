@@ -91,10 +91,8 @@
                 <fontSize>0.046</fontSize>
                 <letterCase>uppercase</letterCase>
                 <lineSpacing>1.2</lineSpacing>
-                <reflectionsOpacity>.25</reflectionsOpacity>
-                <reflectionsFalloff>1.25</reflectionsFalloff>
                 <unfocusedItemOpacity>0.7</unfocusedItemOpacity>
-                <unfocusedItemDimming>.7</unfocusedItemDimming>
+                <unfocusedItemDimming>0.7</unfocusedItemDimming>
                 <zIndex>40</zIndex>
               </carousel>
            
@@ -272,10 +270,8 @@
                 <fontSize>0.046</fontSize>
                 <letterCase>uppercase</letterCase>
                 <lineSpacing>1.2</lineSpacing>
-                <reflectionsOpacity>.25</reflectionsOpacity>
-                <reflectionsFalloff>1.25</reflectionsFalloff>
                 <unfocusedItemOpacity>0.7</unfocusedItemOpacity>
-                <unfocusedItemDimming>.7</unfocusedItemDimming>
+                <unfocusedItemDimming>0.7</unfocusedItemDimming>
                 <zIndex>45</zIndex>
               </carousel>
 
